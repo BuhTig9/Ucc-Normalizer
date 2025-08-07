@@ -1,0 +1,6 @@
+debtor,address,city,state,filing_date,phone
+Acme Inc.,123 Main St.,Berkeley,California,2024-01-15,(123) 456-7890
+ACME INC,123 MAIN STREET,Berkeley,CA,2024-02-01,123.456.7890
+Beta LLC ,456 Elm Rd.,Oakland,CA,2023-12-30,555-1234
+Beta L.L.C.,456 Elm Road ,Oakland,California,2023-11-15,555 1234
+Gamma Co.,789 Pine Ave.,San Francisco,CA,2024-03-05,
